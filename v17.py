@@ -972,7 +972,7 @@ def on_message(ws, message, token, bot_state):
         uptime = round(time.time() - bot_state.START_TIME, 1)
         send_msg(token, c_id,
             "```\n"
-            "╔═════════ TURBO V16 STATUS ═════════╗\n"
+            "╔═════════ ANSH V16 STATUS ═════════╗\n"
             f" UPTIME         : {uptime}s\n"
             f" GLOBAL DELAY   : {bot_state.GLOBAL_DELAY}s\n"
             f" PIC DELAY      : {bot_state.PIC_DELAY}s\n"
